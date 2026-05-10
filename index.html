@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku Puzzle Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <div>
+        <p class="eyebrow">Sudoku Studio</p>
+        <h1>Puzzle Generator</h1>
+      </div>
+
+      <div class="controls" aria-label="Puzzle controls">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="medium" selected>Medium</option>
+          <option value="hard">Hard</option>
+          <option value="expert">Expert</option>
+        </select>
+
+        <button id="newGame" type="button">New Puzzle</button>
+        <button id="checkBoard" type="button">Check</button>
+        <button id="hint" type="button">Hint</button>
+        <button id="reset" type="button">Reset</button>
+        <button id="solve" type="button">Solve</button>
+      </div>
+
+      <div class="stats" aria-label="Puzzle stats">
+        <span id="status">Ready</span>
+        <span id="mistakes">Mistakes: 0</span>
+      </div>
+    </section>
+
+    <section class="game-area" aria-label="Sudoku game">
+      <div id="board" class="board" role="grid" aria-label="Sudoku board"></div>
+
+      <div class="number-pad" aria-label="Number pad">
+        <button type="button" data-number="1">1</button>
+        <button type="button" data-number="2">2</button>
+        <button type="button" data-number="3">3</button>
+        <button type="button" data-number="4">4</button>
+        <button type="button" data-number="5">5</button>
+        <button type="button" data-number="6">6</button>
+        <button type="button" data-number="7">7</button>
+        <button type="button" data-number="8">8</button>
+        <button type="button" data-number="9">9</button>
+        <button type="button" data-number="0">Clear</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
